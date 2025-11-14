@@ -6,8 +6,8 @@ select
  n.comment,
  r.name as r_name,
  r.comment as comments
- from analytics.aditi.stg_nation_2 n 
- join analytics.aditi.stg_region r 
+ from analytics.dbt_aditi.stg_nations n 
+ join analytics.dbt_aditi.stg_regions r 
  on  n.region_id=r.region_id 
 )
 select * from customer

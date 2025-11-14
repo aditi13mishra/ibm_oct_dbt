@@ -6,6 +6,8 @@ sources:
       - name: customers
       - name: nations
       - name: regions
+      - name: lineitems
+      - name: parts
       - name: orders
         config:
           freshness:

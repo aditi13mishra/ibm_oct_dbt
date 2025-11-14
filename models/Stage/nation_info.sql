@@ -6,8 +6,8 @@ select
  n.comment,
  r.name as r_name,
  r.comment as comments
- from {{ref('stg_nation_2')}} n 
- join {{ref('stg_region')}} r 
+ from {{ref('stg_nations')}} n 
+ join {{ref('stg_regions')}} r 
  on  n.region_id=r.region_id 
 )
 select * from customer

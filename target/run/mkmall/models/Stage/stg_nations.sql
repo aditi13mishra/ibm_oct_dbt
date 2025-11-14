@@ -1,0 +1,22 @@
+
+  
+    
+
+create or replace transient table analytics.dbt_aditi.stg_nations
+    
+    
+    
+    as (with nation as(
+select
+        n_nationkey as nation_id,
+        n_name as name,
+        n_regionkey as region_id,
+        n_comment as comment
+from sourcedb.mk_mall.nations
+)
+select * from nation
+    )
+;
+
+
+  

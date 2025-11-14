@@ -1,5 +1,5 @@
 
-  create or replace   view analytics.aditi.stg_customers
+  create or replace   view analytics.dbt_aditi.stg_customers
   
   
   
